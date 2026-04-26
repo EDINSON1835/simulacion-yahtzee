@@ -1,0 +1,2 @@
+# simulacion-yahtzee
+Simulación juego 
